@@ -1,6 +1,6 @@
 *{
     margin:0;
-    font-family: 'Poppins';
+    font-family:monospace;
     box-sizing: border-box;
 }
 .homepage{
@@ -29,15 +29,19 @@
     padding:40px 0px 0px 38px;
 
 }
+label{
+    color:hsl(0, 1%, 44%);
+    font-weight: 200;
+    font-size: 17px;
+}
 .header1{
     display:flex;
     justify-content: start;
     align-items: center;
-    height:65px;
-    width:180px ;
+    height:50px;
+    width:200px ;
     border: 1px solid hsl(0, 0%, 86%);
-    margin-right:108px;
-    padding-left:18px;
+    margin-right:50px;
     font-weight:bold;
     font-size: 30px;
     color: hsl(0, 1%, 44%);
@@ -51,11 +55,12 @@
     display:flex;
     justify-content: start;
     align-items: center;
-    height:20px;
-    width:20px;
+    height:50px;
+    width:200px;
     border: 1px solid hsl(0, 0%, 86%);
     margin-right:5px;
     padding-left:auto;
+    
     font-weight:bold;
     font-size: 25px;
 }
@@ -65,7 +70,7 @@
     font-weight: bold;
     display: flex;
     flex-direction: column;
-    padding-left:38px;
+    padding-left:30px;
     justify-content:space-evenly;
    
     
@@ -79,3 +84,7 @@
     gap:15px;
 
 }
+
+
+
+
