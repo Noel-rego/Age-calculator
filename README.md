@@ -10,4 +10,5 @@ how .value works.
 
 Took a long time getting the logic down, for all the cases ...learnt that this can be done by trial and applying varius data sets to error check.
 
-
+# Error hadling
+Finnaly compleated all the error handling for various cases that may occur and show error below the output boxes accordingly.
