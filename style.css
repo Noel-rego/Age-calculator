@@ -48,17 +48,20 @@ label{
 .header1:hover, .dash:hover{
     border: 1px solid hsl(259, 100%, 65%);
 }
+.errorShowing{
+    color:hsl(0, 100%, 67%);
+}
 .dash { 
-    color: hsl(0, 0%, 8%);            /* FIX: Dark charcoal text color so you can see your typing */
+    color: hsl(0, 0%, 8%);           
     background-color: transparent;
     height: 60px;
-    width: 140px;                     /* Fits standard desktop layout sizing perfectly */
+    width: 140px;                     
     border: 1px solid hsl(0, 0%, 86%);
     border-radius: 8px;
-    padding-left: 16px;               /* Keeps text from hugging the left border edge */
+    padding-left: 16px;       
     font-weight: 800;
     font-size: 28px;
-    outline: none;                    /* Removes default browser input ring */
+    outline: none;                
     box-sizing: border-box;
 }
 .animation{
@@ -78,6 +81,12 @@ button{
     width:30px;
     margin-top:5px;
     margin-right: 25px;
+    background-color:hsl(259, 100%, 65%);
+    color:hsl(0, 0%, 94%);
+}
+button:active{
+    color:hsl(0, 0%, 94%);
+    background-color:hsl(0, 0%, 0%); 
 }
 .result{
     color:hsl(0, 0%, 0%);
@@ -90,12 +99,11 @@ button{
 }
 .dashdash{
     display:inline;
-    color:hsl(259, 100%, 65%)
+    color:hsl(259, 100%, 65%);
 }
 .years, .months, .days{
     display:flex;
     gap:15px;
-
 }
 
 
