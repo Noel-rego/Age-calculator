@@ -2,19 +2,17 @@
 <html>
     <head>
      <title>Age Calculator</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
      <link rel="preconnect" href="https://fonts.googleapis.com">
      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
      <link href="https://fonts.googleapis.com" rel="stylesheet">
      <link rel="stylesheet" href="style.css">
-     <linl rel="stylesheet"href=>
     </head>
 
     <body class="homepage">
-        <script src="java.js"></script>
         <div class="mainfrontview">
          <header>
                <!-- Input section starts here -->
-        <label>
           <div class="header">
            <div class="Day">
             <label for="Day-Input">DAY</label>
@@ -31,30 +29,36 @@
            <div class="Month">
             <label for="Year-Input">YEAR</label>
              <div class="header1">
-                <input class="dash" type="number" id="Year-Inpout" placeholder="  YYYY">
+                <input class="dash" type="number" id="Year-Input" placeholder="  YYYY">
              </div>
            </div>
              <!-- Input section ends here -->
+          </div>
+        </header>
+        <div class="animation">
+           <hr/>
+           <button type="button" id="done">
+            <i class="fa-solid fa-thumbs-up"></i>
+           </button>
         </div>
-         </header>
          <main>
-            <div class="icon"></div>
             <div class="result">
                 <div class="years">
-                    <p class="dashdash">--</p>
-                    <p>years</p>
+                    <div class="dashdash" id="yearResult">--</div>
+                    <div>years</div>
                 </div>
                 <div class="months">
-                    <p class="dashdash">--</p>
-                    <p>months</p>
+                    <div class="dashdash" id="monthResult">--</div>
+                    <div>months</div>
                 </div>
                 <div class="days">
-                    <p class="dashdash">--</p>
-                    <p>days</p>
+                    <div class="dashdash" id="dayResult">--</div>
+                    <div>days</div>
                 </div>
             </div>
          </main>
          <footer></footer>
         </div>
+        <script src="java.js"></script>
     </body>
 </html>
